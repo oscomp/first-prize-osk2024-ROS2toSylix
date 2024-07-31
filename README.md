@@ -2,7 +2,7 @@
     | 题目ID | 题目内容|  
     | ---- | ---- |  
     | proj91 | 移植ROS2到SylixOS |  
-2. 详细说明文档，见./docs文件夹下，或点击[链接](./docs/ROS2移植到SylixOS项目文档.pdf)
+2. 详细说明文档，见./docs文件夹下，或点击[链接](./docs/ROS2移植到SylixOS.pdf)
 3. 例子所在位置
     - examples文件夹(包含源代码和可执行文件):
         - 进程间通信：minimal_pub,minimal_pub
