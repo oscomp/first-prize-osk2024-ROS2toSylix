@@ -1,0 +1,40 @@
+Release/obj/libspdlog.so/src/spdlog-1.9.2/src/cfg.o: \
+ src/spdlog-1.9.2/src/cfg.cpp \
+ src/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h \
+ src/spdlog-1.9.2/include/spdlog/cfg/helpers.h \
+ src/spdlog-1.9.2/include/spdlog/common.h \
+ src/spdlog-1.9.2/include/spdlog/tweakme.h \
+ src/spdlog-1.9.2/include/spdlog/details/null_mutex.h \
+ src/spdlog-1.9.2/include/spdlog/fmt/fmt.h \
+ src/spdlog-1.9.2/include/spdlog/fmt/bundled/core.h \
+ src/spdlog-1.9.2/include/spdlog/fmt/bundled/format.h \
+ src/spdlog-1.9.2/include/spdlog/fmt/bundled/core.h \
+ src/spdlog-1.9.2/include/spdlog/spdlog.h \
+ src/spdlog-1.9.2/include/spdlog/details/registry.h \
+ src/spdlog-1.9.2/include/spdlog/logger.h \
+ src/spdlog-1.9.2/include/spdlog/details/log_msg.h \
+ src/spdlog-1.9.2/include/spdlog/details/backtracer.h \
+ src/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h \
+ src/spdlog-1.9.2/include/spdlog/details/circular_q.h \
+ src/spdlog-1.9.2/include/spdlog/version.h \
+ src/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h \
+ src/spdlog-1.9.2/include/spdlog/details/os.h
+src/spdlog-1.9.2/include/spdlog/cfg/helpers-inl.h:
+src/spdlog-1.9.2/include/spdlog/cfg/helpers.h:
+src/spdlog-1.9.2/include/spdlog/common.h:
+src/spdlog-1.9.2/include/spdlog/tweakme.h:
+src/spdlog-1.9.2/include/spdlog/details/null_mutex.h:
+src/spdlog-1.9.2/include/spdlog/fmt/fmt.h:
+src/spdlog-1.9.2/include/spdlog/fmt/bundled/core.h:
+src/spdlog-1.9.2/include/spdlog/fmt/bundled/format.h:
+src/spdlog-1.9.2/include/spdlog/fmt/bundled/core.h:
+src/spdlog-1.9.2/include/spdlog/spdlog.h:
+src/spdlog-1.9.2/include/spdlog/details/registry.h:
+src/spdlog-1.9.2/include/spdlog/logger.h:
+src/spdlog-1.9.2/include/spdlog/details/log_msg.h:
+src/spdlog-1.9.2/include/spdlog/details/backtracer.h:
+src/spdlog-1.9.2/include/spdlog/details/log_msg_buffer.h:
+src/spdlog-1.9.2/include/spdlog/details/circular_q.h:
+src/spdlog-1.9.2/include/spdlog/version.h:
+src/spdlog-1.9.2/include/spdlog/details/synchronous_factory.h:
+src/spdlog-1.9.2/include/spdlog/details/os.h:
