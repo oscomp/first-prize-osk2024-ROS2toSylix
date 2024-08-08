@@ -1,0 +1,4 @@
+Release/obj/librmw_fastrtps_dynamic_cpp.so/src/rmw_fastrtps_dynamic_cpp/src/serialization_format.o: \
+ src/rmw_fastrtps_dynamic_cpp/src/serialization_format.cpp \
+ src/rmw_fastrtps_dynamic_cpp/include/rmw_fastrtps_dynamic_cpp/serialization_format.hpp
+src/rmw_fastrtps_dynamic_cpp/include/rmw_fastrtps_dynamic_cpp/serialization_format.hpp:
