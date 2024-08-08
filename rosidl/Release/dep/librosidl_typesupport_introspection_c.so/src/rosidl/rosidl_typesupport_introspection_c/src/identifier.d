@@ -1,0 +1,6 @@
+Release/obj/librosidl_typesupport_introspection_c.so/src/rosidl/rosidl_typesupport_introspection_c/src/identifier.o: \
+ src/rosidl/rosidl_typesupport_introspection_c/src/identifier.c \
+ src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/identifier.h \
+ src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/visibility_control.h
+src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/identifier.h:
+src/rosidl/rosidl_typesupport_introspection_c/include/rosidl_typesupport_introspection_c/visibility_control.h:

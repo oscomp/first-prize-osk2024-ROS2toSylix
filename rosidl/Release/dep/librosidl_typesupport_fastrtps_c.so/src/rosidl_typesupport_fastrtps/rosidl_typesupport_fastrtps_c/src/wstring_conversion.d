@@ -1,0 +1,14 @@
+Release/obj/librosidl_typesupport_fastrtps_c.so/src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/src/wstring_conversion.o: \
+ src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/src/wstring_conversion.cpp \
+ src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/include/rosidl_typesupport_fastrtps_c/wstring_conversion.hpp \
+ src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/u16string.h \
+ src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/primitives_sequence.h \
+ src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/include/rosidl_typesupport_fastrtps_c/visibility_control.h \
+ src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/u16string_functions.h \
+ src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/visibility_control.h
+src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/include/rosidl_typesupport_fastrtps_c/wstring_conversion.hpp:
+src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/u16string.h:
+src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/primitives_sequence.h:
+src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_c/include/rosidl_typesupport_fastrtps_c/visibility_control.h:
+src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/u16string_functions.h:
+src/rosidl/rosidl_runtime_c/include/rosidl_runtime_c/visibility_control.h:

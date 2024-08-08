@@ -1,0 +1,4 @@
+Release/obj/librosidl_typesupport_fastrtps_cpp.so/src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_cpp/src/identifier.o: \
+ src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_cpp/src/identifier.cpp \
+ src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_cpp/include/rosidl_typesupport_fastrtps_cpp/visibility_control.h
+src/rosidl_typesupport_fastrtps/rosidl_typesupport_fastrtps_cpp/include/rosidl_typesupport_fastrtps_cpp/visibility_control.h:
